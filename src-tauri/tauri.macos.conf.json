@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "windows": [
+      {
+        "label": "updater",
+        "title": "GPN SMP Launcher",
+        "url": "updater.html",
+        "width": 420,
+        "height": 300,
+        "center": true,
+        "resizable": false,
+        "maximizable": false,
+        "decorations": true,
+        "shadow": true,
+        "visible": false,
+        "backgroundColor": "#07111a",
+        "dragDropEnabled": false,
+        "skipTaskbar": false,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true
+      },
+      {
+        "label": "main",
+        "title": "GPN SMP Launcher",
+        "width": 1200,
+        "height": 730,
+        "minWidth": 900,
+        "minHeight": 580,
+        "center": true,
+        "resizable": true,
+        "decorations": true,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "visible": false,
+        "backgroundColor": "#07111a",
+        "dragDropEnabled": false,
+        "create": false
+      }
+    ]
+  },
+  "bundle": {
+    "macOS": {
+      "signingIdentity": "-",
+      "minimumSystemVersion": "10.15"
+    }
+  }
+}

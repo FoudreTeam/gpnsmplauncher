@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "GPNSMP",
+      "name": "GPN SMP",
+      "description": "Back to Origins",
+      "version": "1.0.0",
+      "address": "exemple.invalid:25565",
+      "minecraftVersion": "1.21.1",
+      "loader": { "type": "neoforge", "version": "21.1.268" },
+      "mainServer": true,
+      "autoconnect": false,
+      "modules": [
+        { "id": "exemple-obligatoire", "name": "Exemple obligatoire", "type": "NeoForgeMod",
+          "artifact": { "size": 10, "MD5": "0123456789abcdef0123456789abcdef", "url": "https://dl.foudremagic.fr/gpn/mods/exemple-obligatoire%2B1.21.1.jar" } },
+        { "id": "exemple-optionnel", "name": "Exemple optionnel", "type": "NeoForgeMod", "required": { "value": false, "def": false },
+          "artifact": { "size": 10, "MD5": "0123456789abcdef0123456789abcdef", "url": "https://dl.foudremagic.fr/gpn/mods/exemple-optionnel.jar" } },
+        { "id": "config/exemple.toml", "name": "exemple.toml", "type": "File",
+          "artifact": { "size": 10, "MD5": "0123456789abcdef0123456789abcdef", "path": "config/exemple.toml", "url": "https://dl.foudremagic.fr/gpn/files/config/exemple.toml" } },
+        { "id": "options.txt", "name": "options.txt", "type": "File", "keepUserChanges": true,
+          "artifact": { "size": 10, "MD5": "0123456789abcdef0123456789abcdef", "path": "options.txt", "url": "https://dl.foudremagic.fr/gpn/files/options.txt" } }
+      ]
+    }
+  ]
+}

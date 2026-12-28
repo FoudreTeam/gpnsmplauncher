@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GPN SMP Launcher</title>
+    <link rel="stylesheet" href="css/app.css">
+    <script src="js/purify.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+</head>
+<body class="no-nav">
+    <!-- Icônes -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-min" viewBox="0 0 12 12"><path d="M1 6h10" stroke="currentColor" stroke-width="1.3"/></symbol>
+            <symbol id="i-max" viewBox="0 0 12 12"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+            <symbol id="i-close" viewBox="0 0 12 12"><path d="M1.5 1.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.3"/></symbol>
+            <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></symbol>
+            <symbol id="i-caret" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+            <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+            <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+            <symbol id="i-logout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></g></symbol>
+            <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></g></symbol>
+            <symbol id="i-signal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20v-3M9 20v-7M14 20V9M19 20V4"/></g></symbol>
+            <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M10 3.5a2 2 0 1 1 4 0V5h4a1 1 0 0 1 1 1v4h-1.5a2 2 0 1 0 0 4H19v4a1 1 0 0 1-1 1h-4v-1.5a2 2 0 1 0-4 0V19H6a1 1 0 0 1-1-1v-4h1.5a2 2 0 1 0 0-4H5V6a1 1 0 0 1 1-1h4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+            <symbol id="i-cube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></g></symbol>
+            <symbol id="i-news" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></g></symbol>
+            <symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.4 6.4L3 16"/><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8"/><path d="M21 3v5h-5M3 21v-5h5"/></g></symbol>
+            <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+            <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g></symbol>
+            <symbol id="i-game" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></g></symbol>
+            <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></g></symbol>
+            <symbol id="i-rocket" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></g></symbol>
+            <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></g></symbol>
+            <symbol id="i-warn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></g></symbol>
+            <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
+            <symbol id="i-terminal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"/></g></symbol>
+            <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></g></symbol>
+                    <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+            <symbol id="i-textsize" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19l5-13 5 13M4.8 14.5h6.4M15 19l3-8 3 8M15.9 16.5h4.2"/></g></symbol>
+            <symbol id="i-portal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 2.5h16v19H4z"/><path d="M8 6.5h8v11H8z"/><path d="M10.5 14.5v-2M13.5 11.5v-2"/></g></symbol>
+            <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5L12 3.5l8.5 7"/><path d="M5.5 9v10.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V9"/></g></symbol>
+            <symbol id="i-grid" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="5" r="2.2"/><circle cx="12" cy="5" r="2.2"/><circle cx="19" cy="5" r="2.2"/><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="12" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/></g></symbol>
+            <symbol id="i-sliders" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.3"/><circle cx="9" cy="17" r="2.3"/></g></symbol>
+            <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.6-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8z" fill="currentColor"/></symbol>
+            <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></g></symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        </defs>
+    </svg>
+
+    <!-- Fond : décors en fondu, lueurs, poussière lumineuse -->
+    <div id="scene">
+        <div class="bg-slides"></div>
+        <div class="orbs"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+        <canvas id="motes"></canvas>
+        <div class="scene-shade"></div>
+    </div>
+
+    <!-- Barre du haut : éléments flottants en verre -->
+    <header id="topbar" data-tauri-drag-region>
+        <div class="brand" data-tauri-drag-region>
+            <img src="img/icon.png" alt="">
+            <span class="wordmark pixel-title">GPN SMP</span>
+        </div>
+        <nav class="navtabs lg refract" id="navTabs">
+            <i class="navtab-glider" id="navGlider"></i>
+            <button class="navtab on" data-view="home"><svg><use href="#i-home"/></svg><span data-i18n="nav.home">Accueil</span></button>
+            <button class="navtab" data-view="news"><svg><use href="#i-news"/></svg><span data-i18n="nav.news">Actualités</span></button>
+            <button class="navtab" data-view="mods"><svg><use href="#i-puzzle"/></svg><span data-i18n="nav.mods">Mods</span></button>
+            <button class="navtab" data-view="settings"><svg><use href="#i-gear"/></svg><span data-i18n="nav.settings">Réglages</span></button>
+        </nav>
+        <div class="top-right">
+            <button id="updatePill" class="update-pill lg hidden" data-i18n-title="upd.install">
+                <svg width="14" height="14"><use href="#i-download"/></svg><span data-i18n="upd.pillShort">Mise à jour</span><i class="bar"></i>
+            </button>
+            <div class="acc-wrap">
+                <button class="acc-btn lg refract" id="accountChip" data-i18n-title="nav.account">
+                    <img id="accAvatar" alt="">
+                    <span class="acc-name" id="accName">—</span>
+                    <svg class="caret"><use href="#i-caret"/></svg>
+                    <i class="acc-dot hidden" id="accDot"></i>
+                </button>
+                <div class="menu lg hidden" id="accountMenu"></div>
+            </div>
+            <div class="win lg refract">
+                <button id="winMin" data-i18n-title="win.min"><svg><use href="#i-min"/></svg></button>
+                <button id="winMax" data-i18n-title="win.max"><svg><use href="#i-max"/></svg></button>
+                <button id="winClose" class="close" data-i18n-title="win.close"><svg><use href="#i-close"/></svg></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Écran de chargement -->
+    <section id="splash">
+        <div class="splash-inner">
+            <svg class="logo-anim" id="splashPortal"></svg>
+            <div class="splash-title pixel-title" id="splashTitle"></div>
+            <div class="splash-status" id="splashStatus"><span>&nbsp;</span></div>
+            <div class="splash-bar"><i></i></div>
+            <div class="splash-error hidden" id="splashError"></div>
+        </div>
+    </section>
+
+    <main id="app">
+        <!-- Connexion -->
+        <section id="view-login" class="view">
+            <div class="login-card lg stagger">
+                <svg class="login-portal" id="loginPortal"></svg>
+                <h1 data-i18n-html="login.title"></h1>
+                <p id="loginLead"></p>
+                <button id="loginBtn" class="btn btn-primary btn-ms">
+                    <span class="ms-logo"><i style="background:#f25022"></i><i style="background:#7fba00"></i><i style="background:#00a4ef"></i><i style="background:#ffb900"></i></span>
+                    <span class="lbl" data-i18n="login.button"></span>
+                </button>
+                <ol class="steps hidden" id="loginSteps"></ol>
+                <div class="login-note"><svg><use href="#i-lock"/></svg><span data-i18n="login.note"></span></div>
+                <button id="loginBack" class="btn btn-link hidden" data-i18n="login.back"></button>
+            </div>
+        </section>
+
+        <!-- Accueil -->
+        <section id="view-home" class="view">
+            <div class="home-grid">
+                <div class="hero stagger">
+                    <div class="kicker" id="homeKicker"></div>
+                    <h1 class="hero-title pixel-title" id="homeTitle">GPN SMP</h1>
+                    <div class="hero-chips">
+                        <span class="chip lg"><svg><use href="#i-cube"/></svg><span id="versionText"></span></span>
+                        <span class="chip lg"><svg><use href="#i-puzzle"/></svg><span id="modsText"></span></span>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="play-btn lg refract idle" id="playBtn">
+                            <i class="fill" id="playFill"></i>
+                            <span class="play-label"><svg class="ico-play"><use href="#i-play"/></svg><i class="pulse"></i><span id="playLabel"></span></span>
+                        </button>
+                        <button class="round-btn lg refract" id="optionsBtn" data-i18n-title="home.options"><svg><use href="#i-sliders"/></svg></button>
+                        <button class="btn btn-glass btn-sm hidden" id="cancelBtn" data-i18n="play.cancel"></button>
+                        <button class="btn btn-glass btn-sm hidden" id="logBtn"><svg><use href="#i-terminal"/></svg><span data-i18n="play.log"></span></button>
+                    </div>
+                    <div class="launch-status" id="launchStatus">
+                        <div class="phase" id="phaseTitle"></div>
+                        <div class="phase-sub" id="phaseSub"></div>
+                        <div class="progress" id="progress"><i id="progressBar"></i></div>
+                    </div>
+                </div>
+
+                <aside class="widgets stagger">
+                    <div class="widget lg server-widget">
+                        <div class="w-head"><span class="w-title"><i class="live" id="statusDot"></i><span id="statusText"></span></span><span class="w-version" id="serverVersion"></span></div>
+                        <div class="w-big"><b id="playersNow">–</b><span id="playersMax"></span></div>
+                        <div class="w-foot">
+                            <span class="w-stat" id="pingChip"><svg><use href="#i-signal"/></svg><span id="pingText">–</span></span>
+                            <span class="w-bar"><i id="playersBar"></i></span>
+                        </div>
+                    </div>
+                    <div class="widget lg news-widget">
+                        <div class="w-head"><span class="w-title"><svg><use href="#i-news"/></svg><span data-i18n="w.news"></span></span>
+                            <button class="w-link" id="seeAllNews"><span data-i18n="w.seeAll"></span><svg><use href="#i-arrow"/></svg></button></div>
+                        <div class="w-news" id="homeNews"></div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Actualités -->
+        <section id="view-news" class="view page">
+            <div class="page-inner">
+                <div class="page-head">
+                    <div>
+                        <h2 data-i18n="news.title"></h2>
+                        <p class="lead" data-i18n="news.lead"></p>
+                    </div>
+                    <button class="round-btn lg refract" id="newsRefresh" data-i18n-title="news.refresh"><svg><use href="#i-refresh"/></svg></button>
+                </div>
+                <div class="news-grid" id="newsList"></div>
+            </div>
+        </section>
+
+        <!-- Mods -->
+        <section id="view-mods" class="view page">
+            <div class="page-inner narrow" id="modsPane"></div>
+        </section>
+
+        <!-- Réglages -->
+        <section id="view-settings" class="view page">
+            <div class="settings-shell">
+                <div class="tabs-wrap lg">
+                <nav class="tabs">
+                    <h2 data-i18n="set.title"></h2>
+                    <button class="tab on" data-tab="account"><svg><use href="#i-user"/></svg><span data-i18n="tab.account"></span></button>
+                    <button class="tab" data-tab="game"><svg><use href="#i-game"/></svg><span data-i18n="tab.game"></span></button>
+                    <button class="tab" data-tab="java"><svg><use href="#i-chip"/></svg><span data-i18n="tab.java"></span></button>
+                    <button class="tab" data-tab="access"><svg><use href="#i-eye"/></svg><span data-i18n="tab.access"></span></button>
+                    <button class="tab" data-tab="launcher"><svg><use href="#i-rocket"/></svg><span data-i18n="tab.launcher"></span></button>
+                    <button class="tab" data-tab="about"><svg><use href="#i-portal"/></svg><span data-i18n="tab.about"></span></button>
+                    <div class="foot" id="settingsFoot"></div>
+                </nav>
+                </div>
+                <div class="pane-wrap lg"><div class="pane" id="settingsPane"></div></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-root"></div>
+    <div id="toasts"></div>
+</body>
+</html>

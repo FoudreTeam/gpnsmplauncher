@@ -1,0 +1,99 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "GPN SMP Launcher",
+  "version": "1.0.0",
+  "identifier": "fr.foudremagic.gpnsmplauncher",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "updater",
+        "title": "GPN SMP Launcher",
+        "url": "updater.html",
+        "width": 420,
+        "height": 300,
+        "center": true,
+        "resizable": false,
+        "maximizable": false,
+        "decorations": false,
+        "shadow": true,
+        "visible": false,
+        "backgroundColor": "#07111a",
+        "dragDropEnabled": false,
+        "skipTaskbar": false
+      },
+      {
+        "label": "main",
+        "title": "GPN SMP Launcher",
+        "width": 1200,
+        "height": 730,
+        "minWidth": 900,
+        "minHeight": 580,
+        "center": true,
+        "resizable": true,
+        "decorations": false,
+        "shadow": true,
+        "visible": false,
+        "backgroundColor": "#07111a",
+        "dragDropEnabled": false,
+        "create": false
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: https:",
+        "font-src": "'self'",
+        "media-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost",
+        "frame-src": "'none'",
+        "object-src": "'none'",
+        "base-uri": "'self'",
+        "form-action": "'none'"
+      },
+      "freezePrototype": true
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis",
+      "appimage",
+      "dmg"
+    ],
+    "publisher": "FoudreTeam",
+    "copyright": "GPN SMP © 2026 FoudreTeam, Foudremagic - All Rights Reserved.",
+    "category": "Game",
+    "shortDescription": "Launcher officiel de GPN SMP",
+    "longDescription": "Launcher officiel de GPN SMP",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "French",
+          "English"
+        ],
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico",
+        "headerImage": "windows/nsis-header.bmp",
+        "sidebarImage": "windows/nsis-sidebar.bmp"
+      }
+    }
+  }
+}

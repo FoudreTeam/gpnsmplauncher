@@ -1,0 +1,13 @@
+{
+  "id": "GPNSMP",
+  "name": "GPN SMP",
+  "description": "Back to Origins",
+  "version": "2.0.0",
+  "address": "game45-fr.hosterfy.com:20270",
+  "minecraftVersion": "1.21.1",
+  "neoforge": "21.1.244",
+  "autoconnect": true,
+  "rss": "",
+  "adresseFichiers": "https://dl.foudremagic.fr/gpn",
+  "modsOptionnels": {}
+}

@@ -1,0 +1,201 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "GPNSMP",
+      "name": "GPN SMP",
+      "description": "Back to Origins",
+      "version": "2.0.0",
+      "address": "game45-fr.hosterfy.com:20270",
+      "minecraftVersion": "1.21.1",
+      "loader": {
+        "type": "neoforge",
+        "version": "21.1.244"
+      },
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "aether",
+          "name": "The Aether",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 40223909,
+            "MD5": "87bb550408f2833299a93980c2f41bb0",
+            "url": "https://dl.foudremagic.fr/gpn/mods/aether-1.21.1-1.5.10-neoforge.jar"
+          }
+        },
+        {
+          "id": "architectury",
+          "name": "Architectury",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 584734,
+            "MD5": "aefbea361809755c331126bcff6e6d3e",
+            "url": "https://dl.foudremagic.fr/gpn/mods/architectury-13.0.11-neoforge.jar"
+          }
+        },
+        {
+          "id": "collective",
+          "name": "Collective",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 1807740,
+            "MD5": "c364a11dec2d5224221daeed76c2557b",
+            "url": "https://dl.foudremagic.fr/gpn/mods/collective-1.21.1-9.8.jar"
+          }
+        },
+        {
+          "id": "create",
+          "name": "Create",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 19123767,
+            "MD5": "179189c52b45a469e683570be4e77188",
+            "url": "https://dl.foudremagic.fr/gpn/mods/create-1.21.1-6.0.10.jar"
+          }
+        },
+        {
+          "id": "easy_npc",
+          "name": "Easy NPC",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 3116453,
+            "MD5": "85202350f0ecce13abbe9f490b0e36da",
+            "url": "https://dl.foudremagic.fr/gpn/mods/easy_npc-neoforge-1.21.1-7.23.0.jar"
+          }
+        },
+        {
+          "id": "easy_npc_bundle",
+          "name": "Easy NPC: Bundle",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 23897,
+            "MD5": "9be1056cec67c1687dc2a595bd6822b9",
+            "url": "https://dl.foudremagic.fr/gpn/mods/easy_npc_bundle-neoforge-1.21.1-7.23.0.jar"
+          }
+        },
+        {
+          "id": "easy_npc_config_ui",
+          "name": "Easy NPC: Config UI",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 1039683,
+            "MD5": "07d2b16e1055d57a32572fd8ecd1ccc9",
+            "url": "https://dl.foudremagic.fr/gpn/mods/easy_npc_config_ui-neoforge-1.21.1-7.23.0.jar"
+          }
+        },
+        {
+          "id": "geophilic",
+          "name": "Geophilic",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 1115993,
+            "MD5": "27ea4d1eae1961cd0800556de4098d0b",
+            "url": "https://dl.foudremagic.fr/gpn/mods/Geophilic%20v3.7.mod.jar"
+          }
+        },
+        {
+          "id": "justmobheads",
+          "name": "Just Mob Heads",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 157785,
+            "MD5": "1f97602b3398bad088c3c75e9435cbef",
+            "url": "https://dl.foudremagic.fr/gpn/mods/justmobheads-1.21.1-9.6.jar"
+          }
+        },
+        {
+          "id": "justplayerheads",
+          "name": "Just Player Heads",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 46476,
+            "MD5": "d88f5c2495a0e7af8023ddaae411b0ad",
+            "url": "https://dl.foudremagic.fr/gpn/mods/justplayerheads-1.21.1-4.5.jar"
+          }
+        },
+        {
+          "id": "mcwfurnitures",
+          "name": "Macaw's Furniture",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 2080436,
+            "MD5": "bef925460c964754872b28a13b2e2a74",
+            "url": "https://dl.foudremagic.fr/gpn/mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar"
+          }
+        },
+        {
+          "id": "owo",
+          "name": "oωo",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 1223197,
+            "MD5": "7f32dc03afe6f49fe8e08c99c3050d9d",
+            "url": "https://dl.foudremagic.fr/gpn/mods/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar"
+          }
+        },
+        {
+          "id": "shw",
+          "name": "Set Home & Waypoints",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 58388,
+            "MD5": "ccf73c0abee5cca3712cc3c79e25b380",
+            "url": "https://dl.foudremagic.fr/gpn/mods/set-home-waypoints-neoforge-2.0.0.jar"
+          }
+        },
+        {
+          "id": "simpletpa",
+          "name": "SimpleTPA",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 30005,
+            "MD5": "68cfc78a6c9a57228c5282e28111e82c",
+            "url": "https://dl.foudremagic.fr/gpn/mods/simpletpa-neoforge-1.21.1-1.3.0.jar"
+          }
+        },
+        {
+          "id": "sophisticatedbackpacks",
+          "name": "Sophisticated Backpacks",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 1377347,
+            "MD5": "ad8165ca5a7e33dc950e2b938fcd9266",
+            "url": "https://dl.foudremagic.fr/gpn/mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+          }
+        },
+        {
+          "id": "sophisticatedcore",
+          "name": "Sophisticated Core",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 1882482,
+            "MD5": "cd0e6fd6b59debf7b9509cf39f45ccfa",
+            "url": "https://dl.foudremagic.fr/gpn/mods/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+          }
+        },
+        {
+          "id": "stellarity",
+          "name": "Stellarity",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 12889388,
+            "MD5": "2e92baa49c2521030b9c4de475b90c43",
+            "url": "https://dl.foudremagic.fr/gpn/mods/Stellarity-3.1.0.jar"
+          }
+        },
+        {
+          "id": "undergarden",
+          "name": "The Undergarden",
+          "type": "NeoForgeMod",
+          "artifact": {
+            "size": 45294936,
+            "MD5": "e60107eb8cc3cab98883acb91e124e05",
+            "url": "https://dl.foudremagic.fr/gpn/mods/The_Undergarden-1.21.1-0.9.6.jar"
+          }
+        }
+      ]
+    }
+  ]
+}
