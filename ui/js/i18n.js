@@ -251,7 +251,7 @@ const fr = {
     'set.about.install': 'Installer',
     'set.about.check': 'Rechercher',
     'set.about.checking': 'Recherche…',
-    'set.about.legal': 'GPN SMP Launcher © 2026 FoudreTeam, Foudremagic. Minecraft est une marque de Mojang AB, ce launcher n\'est pas affilié à Mojang ni à Microsoft.',
+    'set.about.legal': 'GPN SMP Launcher © 2026 FoudreTeam, Foudremagic. FoudreTeam fournit uniquement ce launcher : GPN SMP est un serveur indépendant, géré par sa propre équipe. Minecraft est une marque de Mojang AB, ce launcher n\'est pas affilié à Mojang ni à Microsoft.',
 
     'err.title': 'Erreur',
 
@@ -504,7 +504,7 @@ const en = {
     'set.about.install': 'Install',
     'set.about.check': 'Check',
     'set.about.checking': 'Checking…',
-    'set.about.legal': 'GPN SMP Launcher © 2026 FoudreTeam, Foudremagic. Minecraft is a trademark of Mojang AB; this launcher is not affiliated with Mojang or Microsoft.',
+    'set.about.legal': 'GPN SMP Launcher © 2026 FoudreTeam, Foudremagic. FoudreTeam only provides this launcher: GPN SMP is an independent server, run by its own team. Minecraft is a trademark of Mojang AB; this launcher is not affiliated with Mojang or Microsoft.',
 
     'err.title': 'Error',
 

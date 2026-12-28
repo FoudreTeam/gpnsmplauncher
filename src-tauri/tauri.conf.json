@@ -67,10 +67,10 @@
       "dmg"
     ],
     "publisher": "FoudreTeam",
-    "copyright": "GPN SMP © 2026 FoudreTeam, Foudremagic - All Rights Reserved.",
+    "copyright": "GPN SMP Launcher © 2026 FoudreTeam, Foudremagic - All Rights Reserved.",
     "category": "Game",
-    "shortDescription": "Launcher officiel de GPN SMP",
-    "longDescription": "Launcher officiel de GPN SMP",
+    "shortDescription": "Launcher du serveur GPN SMP, fourni par FoudreTeam",
+    "longDescription": "Launcher du serveur GPN SMP, fourni par FoudreTeam",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

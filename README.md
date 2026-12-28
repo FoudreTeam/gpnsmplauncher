@@ -4,6 +4,9 @@ Launcher de GPN SMP (Minecraft 1.21.1, NeoForge). Tout le moteur est en Rust (t�
 vérifications, Java, NeoForge, comptes Microsoft, lancement) ; l'interface est une page web légère
 affichée par WebView2, déjà présent sur Windows 10/11.
 
+GPN SMP Launcher © 2026 FoudreTeam, Foudremagic. FoudreTeam fournit uniquement le launcher : GPN SMP est un
+serveur indépendant, géré par sa propre équipe.
+
 ## Développer
 
 À installer une seule fois : Rust (`winget install Rustlang.Rustup`) et les Build Tools C++ de Visual Studio.

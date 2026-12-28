@@ -1,7 +1,7 @@
 [package]
 name = "gpnsmp-launcher"
 version = "1.0.0"
-description = "Launcher officiel de GPN SMP"
+description = "Launcher du serveur GPN SMP, fourni par FoudreTeam"
 authors = ["FoudreTeam"]
 license = "All Rights Reserved"
 edition = "2021"
